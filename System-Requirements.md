@@ -1,5 +1,3 @@
-# System Requirements
-
 ## Functional Requirements
 1. Authentication:
    1. Sign up
