@@ -14,7 +14,7 @@
    1. Display recipe recommendations
    1. Filter recipe reccomendations
 
-1. Recipe Curation Management:
+1. Recipe Creation Management:
    1. Add/edit recipe ingredients
    1. Add/edit recipe steps
    1. Add/edit recipe images
