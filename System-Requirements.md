@@ -3,6 +3,7 @@
    1. Sign up
    1. Login
    1. Logout
+   1. Forgot password
 
 1. Profile Management:
    1. View favourited recipes
@@ -11,13 +12,24 @@
 
 1. Recommendation Management:
    1. Add/edit search ingredients
-   1. Display recipe recommendations
-   1. Filter recipe reccomendations
+   1. Display recipes that have specified ingredients
+   1. Display recipes that have one more ingredient than specified
+   1. Filter recommended recipes
 
-1. Recipe Creation Management:
+1. Creation Management:
    1. Add/edit recipe ingredients
    1. Add/edit recipe steps
    1. Add/edit recipe images
+
+1. Search Management:
+   1. Search by recipe categories
+   1. Search by name
+   1. Show popular recipe searches
+
+1. Recipe Management:
+   1. Add recipe review
+   1. View recipe ingredients, images, and steps
+   1. Favourite recipe
 
 ## Non-functional Requirements
 
