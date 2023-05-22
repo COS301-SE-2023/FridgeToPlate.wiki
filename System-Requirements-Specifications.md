@@ -33,5 +33,5 @@
 
 ## Non-functional Requirements
 
-## Use Case Diagram
-![Demo 1 High Level Use Case Diagram](https://github.com/COS301-SE-2023/FridgeToPlate/assets/64923970/2c66706e-45f1-4599-a175-32c74b26f4f7)
+## High Level Use Case Diagram
+<img src="https://github.com/COS301-SE-2023/FridgeToPlate/assets/64923970/2c66706e-45f1-4599-a175-32c74b26f4f7" height="1750">
