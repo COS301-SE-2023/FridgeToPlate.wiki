@@ -52,5 +52,3 @@
 
 ### Recipe Management Subsystem
 <img src="https://github.com/COS301-SE-2023/FridgeToPlate/assets/64923970/42ed18aa-cb80-4ff0-aa27-f7db37077903" width="750">
-
-## Class Diagram
