@@ -1,1 +1,6 @@
-Welcome to the FridgeToPlate wiki!
+## Introduction
+
+Extensive Documentation:
+* [Functional Requirements](https://github.com/COS301-SE-2023/FridgeToPlate/wiki/Functional-Requirements)
+* [Architectural Requirements](https://github.com/COS301-SE-2023/FridgeToPlate/wiki/Architectural-Requirements)
+* [System Diagrams](https://github.com/COS301-SE-2023/FridgeToPlate/wiki/System-Diagrams)
