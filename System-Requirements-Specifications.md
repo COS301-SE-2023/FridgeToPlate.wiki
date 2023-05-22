@@ -80,17 +80,6 @@ other users’ recipes.
    1. View recipe ingredients, images, and steps
    1. Favourite recipe
 
-## Non-functional Requirements
-* **Performance:** Responsive for most user devices
-* **Security:** Data stored securely and encrypted where necessary
-* **Privacy:** The app must adhere to privacy regulations
-* **Availability:** Minimal downtown
-* **Reliability:** All actions performed by the user perform the results intended
-* **Usability:** Natural user experience, where new users easily understand the application
-* **Maintainability:** The app should be modular for easy updates and modifications
-* **Scalability:** Able to handle high volume of concurrent users without slowdown
-* **Compatibility:** Usable across most user devices
-
 ## Use Case Diagrams
 ### High Level
 <img src="https://github.com/COS301-SE-2023/FridgeToPlate/assets/64923970/5ab5c8f4-6bb5-4feb-90b8-8ad9ceee220e" height="1750">
