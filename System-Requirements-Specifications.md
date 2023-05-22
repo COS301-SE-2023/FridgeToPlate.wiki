@@ -18,7 +18,7 @@ The **end-user** in this regard would be the actor that will be using the applic
 
 As per use case diagrams, the user stories would be as follows for each subsystem:
 
-## User stories
+## User Stories
 
 ### Authentication
 1. As an end user, I would like to be able to sign up on the platform so that I can have my credentials and preferences stored on the system and access them when I use the system.
@@ -81,6 +81,15 @@ other users’ recipes.
    1. Favourite recipe
 
 ## Non-functional Requirements
+* **Performance:** Responsive for most user devices
+* **Security:** Data stored securely and encrypted where necessary
+* **Privacy:** The app must adhere to privacy regulations
+* **Availability:** Minimal downtown
+* **Reliability:** All actions performed by the user perform the results intended
+* **Usability:** Natural user experience, where new users easily understand the application
+* **Maintainability:** The app should be modular for easy updates and modifications
+* **Scalability:** Able to handle high volume of concurrent users without slowdown
+* **Compatibility:** Usable across most user devices
 
 ## Use Case Diagrams
 ### High Level
@@ -103,3 +112,5 @@ other users’ recipes.
 
 ### Recipe Management Subsystem
 <img src="https://github.com/COS301-SE-2023/FridgeToPlate/assets/64923970/42ed18aa-cb80-4ff0-aa27-f7db37077903" width="750">
+
+## Class Diagram
