@@ -33,5 +33,24 @@
 
 ## Non-functional Requirements
 
-## High Level Use Case Diagram
-<img src="https://github.com/COS301-SE-2023/FridgeToPlate/assets/64923970/2c66706e-45f1-4599-a175-32c74b26f4f7" height="1750">
+## Use Case Diagrams
+### High Level
+<img src="https://github.com/COS301-SE-2023/FridgeToPlate/assets/64923970/5ab5c8f4-6bb5-4feb-90b8-8ad9ceee220e" height="1750">
+
+### Authentication Subsystem
+<img src="https://github.com/COS301-SE-2023/FridgeToPlate/assets/64923970/7f65e1a6-5117-45ab-aa62-8076a4ac0ef6" width="750">
+
+### Profile Management Subsystem
+<img src="https://github.com/COS301-SE-2023/FridgeToPlate/assets/64923970/01e2f62f-806d-4783-a782-ae6e8984f587" width="750">
+
+### Recommendation Management Subsystem
+<img src="https://github.com/COS301-SE-2023/FridgeToPlate/assets/64923970/f6bed5ef-bcf2-46d8-a7c8-fbddbecb04f4" width="750">
+
+### Recipe Creation Management Subsystem
+<img src="https://github.com/COS301-SE-2023/FridgeToPlate/assets/64923970/a343c1dd-64b3-4d58-a60b-b83d76f125d6" width="550">
+
+### Search Management Subsystem
+<img src="https://github.com/COS301-SE-2023/FridgeToPlate/assets/64923970/235c7857-8a84-4025-aafa-4633bb7605c4" width="750">
+
+### Recipe Management Subsystem
+<img src="https://github.com/COS301-SE-2023/FridgeToPlate/assets/64923970/42ed18aa-cb80-4ff0-aa27-f7db37077903" width="750">
