@@ -8,4 +8,4 @@ System Documentation:
 * [System Diagrams](https://github.com/COS301-SE-2023/FridgeToPlate/wiki/System-Diagrams)
 
 Past Versions:
-* [Version 1](https://github.com/COS301-SE-2023/FridgeToPlate/wiki/System-Requirement-Specification-V1)
+* [SRS Version 1](https://github.com/COS301-SE-2023/FridgeToPlate/wiki/System-Requirement-Specification-V1)
