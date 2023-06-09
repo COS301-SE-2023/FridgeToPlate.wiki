@@ -7,5 +7,5 @@ System Documentation:
 * [Architectural Requirements](https://github.com/COS301-SE-2023/FridgeToPlate/wiki/Architectural-Requirements)
 * [System Diagrams](https://github.com/COS301-SE-2023/FridgeToPlate/wiki/System-Diagrams)
 
-Past Versions:
+Previous Versions:
 * [SRS Version 1](https://github.com/COS301-SE-2023/FridgeToPlate/wiki/System-Requirement-Specification-V1)
