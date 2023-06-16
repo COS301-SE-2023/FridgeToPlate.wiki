@@ -1,4 +1,6 @@
 ## Functional Requirements
+Specific use cases completed for each demo can be found [here](https://github.com/COS301-SE-2023/FridgeToPlate/releases).
+
 1. Authentication:
    1. Sign up
    1. Login
