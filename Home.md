@@ -5,6 +5,7 @@ System Documentation:
 * [User Stories](https://github.com/COS301-SE-2023/FridgeToPlate/wiki/User-Stories)
 * [Functional Requirements](https://github.com/COS301-SE-2023/FridgeToPlate/wiki/Functional-Requirements)
 * [Architectural Requirements](https://github.com/COS301-SE-2023/FridgeToPlate/wiki/Architectural-Requirements)
+* [Data Models](https://github.com/COS301-SE-2023/FridgeToPlate/wiki/Data-Models)
 * [System Diagrams](https://github.com/COS301-SE-2023/FridgeToPlate/wiki/System-Diagrams)
 
 Previous Versions:
