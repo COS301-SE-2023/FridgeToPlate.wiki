@@ -10,8 +10,8 @@
 * **Compatibility:** Usable across most user devices
 
 ## Architectural Patterns
-* **Three-tier:**
-* **Service-oriented:**
+* **Three-tier:** 
+* **Service-oriented:** 
 * **MVC:**
 * **Publish-subscribe:**
 * **Component-based Development:**
