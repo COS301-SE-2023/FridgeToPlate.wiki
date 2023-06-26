@@ -12,7 +12,6 @@
 ## Architectural Patterns
 * **Three-tier:**
 * **Service-oriented:**
-* **Layered:**
 * **MVC:**
 * **Publish-subscribe:**
 * **Component-based Development:**
