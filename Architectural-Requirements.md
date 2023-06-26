@@ -31,3 +31,57 @@
 * **Memento Pattern**: This pattern is used to model the data persistence in the database and how much is handled.
 
 ## Constraints
+
+## Technology Choices
+### Frontend
+Angular:
+* **Overview:**
+* **Pros:**
+* **Cons:**
+
+React:
+* **Overview:**
+* **Pros:**
+* **Cons:**
+
+Ionic:
+* **Overview:**
+* **Pros:**
+* **Cons:**
+
+### Backend
+NestJS:
+* **Overview:**
+* **Pros:**
+* **Cons:**
+
+Django:
+* **Overview:**
+* **Pros:**
+* **Cons:**
+
+Spring Boot:
+* **Overview:**
+* **Pros:**
+* **Cons:**
+
+### Database
+MySQL:
+* **Overview:**
+* **Pros:**
+* **Cons:**
+
+DynamoDB:
+* **Overview:**
+* **Pros:**
+* **Cons:**
+
+AWS RDS:
+* **Overview:**
+* **Pros:**
+* **Cons:**
+
+### Final Tech Stack
+* **Frontend:** Angular
+* **Backend:** Spring Boot
+* **Database:** DynamoDB
