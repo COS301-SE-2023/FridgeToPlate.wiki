@@ -31,6 +31,10 @@
 * **Memento Pattern**: This pattern is used to model the data persistence in the database and how much is handled.
 
 ## Constraints
+* **Users Hardware Resources:** Seeing as this application is a web app it should be light on users' system resources to allow different devices to access the application effectively.
+* **AWS Client:** As our client AWS ensures that we use their architecture for the deployment and execution of background resources.
+* **Open Source:** Our client specified that all code must be open source, meaning all libraries must be open source.
+* **Cost:** The system and all its infrastructure must have a total cost of less than $50 for the entirety of development and distribution.
 
 ## Technology Choices
 ### Frontend
