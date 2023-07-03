@@ -3,7 +3,7 @@
 * [User Stories](https://github.com/COS301-SE-2023/FridgeToPlate/wiki/User-Stories)
 * [Functional Requirements](https://github.com/COS301-SE-2023/FridgeToPlate/wiki/Functional-Requirements)
 * [Architectural Requirements](https://github.com/COS301-SE-2023/FridgeToPlate/wiki/Architectural-Requirements)
-* [Database Models](https://github.com/COS301-SE-2023/FridgeToPlate/wiki/Data-Models)
+* [Data Models](https://github.com/COS301-SE-2023/FridgeToPlate/wiki/Data-Models)
 * [System Diagrams](https://github.com/COS301-SE-2023/FridgeToPlate/wiki/System-Diagrams)
 * [System Requirements Spec v1](https://github.com/COS301-SE-2023/FridgeToPlate/wiki/System-Requirement-Specification-V1)
 * [System Requirements Spec v2](https://github.com/COS301-SE-2023/FridgeToPlate/wiki/System-Requirement-Specification-V2)
