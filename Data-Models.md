@@ -1,8 +1,8 @@
 ## Application Models
 ### Angular Interfaces
-![Angular Models](https://github.com/COS301-SE-2023/FridgeToPlate/assets/64923970/2722909d-ea66-42c4-b7ae-4643572c5d0d)
+![Angular Models](https://github.com/COS301-SE-2023/FridgeToPlate/assets/64923970/50ae4c65-07f8-4e07-8db0-10cc68e879c4)
 
 ### Spring Boot Classes
-![Spring Boot Models](https://github.com/COS301-SE-2023/FridgeToPlate/assets/64923970/ad752121-0cb4-403f-aabb-3ffa72f9e541)
+![Spring Boot Models](https://github.com/COS301-SE-2023/FridgeToPlate/assets/64923970/dfefc232-4ac4-490e-8997-19eed44b42b8)
 
 ## Database Models
