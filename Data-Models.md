@@ -1,5 +1,5 @@
 ## Application Models
-**THIS IS BEING UPDATED BUT ALL ID should be Id**
+**THIS IS BEING UPDATED BUT ALL ID should be Id, and date will be stored as a string**
 ### Angular Interfaces
 ![Angular Models](https://github.com/COS301-SE-2023/FridgeToPlate/assets/64923970/6b8346ad-842a-489c-9710-3b87b535762a)
 
