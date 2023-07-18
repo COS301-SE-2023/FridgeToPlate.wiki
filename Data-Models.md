@@ -1,9 +1,8 @@
 ## Application Models
-**THIS IS BEING UPDATED BUT ALL ID should be Id, and date will be stored as a string**
 ### Angular Interfaces
-![Angular Models](https://github.com/COS301-SE-2023/FridgeToPlate/assets/64923970/6b8346ad-842a-489c-9710-3b87b535762a)
+![Angular Models](https://github.com/COS301-SE-2023/FridgeToPlate/assets/64923970/fc2d8379-4c57-449c-9900-da91ac4f14ed)
 
 ### Spring Boot Classes
-![Spring Boot Models](https://github.com/COS301-SE-2023/FridgeToPlate/assets/64923970/2db3e80e-130c-4514-b7f4-e2fc0eb6f052)
+![Spring Boot Models](https://github.com/COS301-SE-2023/FridgeToPlate/assets/64923970/71c8e9e9-8b28-48b5-ba1b-57a9afa8a775)
 
 ## Database Models
