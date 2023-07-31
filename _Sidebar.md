@@ -1,4 +1,4 @@
-# SRS Menu
+# SRS Index
 * [Home](https://github.com/COS301-SE-2023/FridgeToPlate/wiki)
 * [User Stories](https://github.com/COS301-SE-2023/FridgeToPlate/wiki/User-Stories)
 * [Functional Requirements](https://github.com/COS301-SE-2023/FridgeToPlate/wiki/Functional-Requirements)
