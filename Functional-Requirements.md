@@ -44,7 +44,7 @@ Specific use cases completed for each demo can be found [here](https://github.co
    1. Show notifications outside the application
 
 1. Meal Plan Management:
-   1. Add/remove recipe to meal plan
+   1. Add/remove recipe
    1. View meal plan
    1. Show shopping list
 
