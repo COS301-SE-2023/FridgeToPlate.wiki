@@ -9,3 +9,6 @@
 * [System Requirements Spec v1](https://github.com/COS301-SE-2023/FridgeToPlate/wiki/System-Requirement-Specification-V1)
 
 # Other Documents
+* [User Manual](https://github.com/COS301-SE-2023/FridgeToPlate/wiki/User-Manual)
+* [Technical Installation Manual](https://github.com/COS301-SE-2023/FridgeToPlate/wiki/Technical-Installation-Document)
+* [Coding Standards](https://github.com/COS301-SE-2023/FridgeToPlate/wiki/Coding-Standards)
