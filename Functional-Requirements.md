@@ -11,9 +11,11 @@ Specific use cases completed for each demo can be found [here](https://github.co
    1. View favourited recipes
    1. Edit user preferences
    1. Edit user details
+   1. View created recipes
 
 1. Recommendation Management:
    1. Add/edit search ingredients
+   1. Add ingredients based on barcode
    1. Display recipes that have specified ingredients
    1. Display recipes that have one more ingredient than specified
    1. Filter recommended recipes
@@ -32,6 +34,19 @@ Specific use cases completed for each demo can be found [here](https://github.co
    1. Add recipe review
    1. View recipe ingredients, images, and steps
    1. Favourite recipe
+   1. Remove recipe review
+   1. Show recipe analytics
+
+1. Notification Management:
+   1. View notifications
+   1. Set notification settings
+   1. Clear notifications
+   1. Show notifications outside the application
+
+1. Meal Plan Management:
+   1. Add/remove recipe to meal plan
+   1. View meal plan
+   1. Show shopping list
 
 ## Use Case Diagrams
 ### High Level
