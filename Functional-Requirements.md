@@ -23,6 +23,8 @@ Specific use cases completed for each demo can be found [here](https://github.co
    1. Add/edit recipe ingredients
    1. Add/edit recipe steps
    1. Add/edit recipe images
+   1. Add/edit tags
+   1. Add/edit details
 
 1. Search Management:
    1. Search by recipe categories
@@ -40,7 +42,7 @@ Specific use cases completed for each demo can be found [here](https://github.co
    1. View notifications
    1. Set notification settings
    1. Clear notifications
-   1. Show notifications outside the application
+   1. Push notifications
 
 1. Meal Plan Management:
    1. Add/remove recipe
@@ -48,23 +50,26 @@ Specific use cases completed for each demo can be found [here](https://github.co
    1. Show shopping list
 
 ## Use Case Diagrams
-### High Level
-<img src="https://github.com/COS301-SE-2023/FridgeToPlate/assets/64923970/5ab5c8f4-6bb5-4feb-90b8-8ad9ceee220e" height="1750">
-
 ### Authentication Subsystem
 <img src="https://github.com/COS301-SE-2023/FridgeToPlate/assets/64923970/7f65e1a6-5117-45ab-aa62-8076a4ac0ef6" width="750">
 
 ### Profile Management Subsystem
-<img src="https://github.com/COS301-SE-2023/FridgeToPlate/assets/64923970/01e2f62f-806d-4783-a782-ae6e8984f587" width="750">
+<img src="https://github.com/COS301-SE-2023/FridgeToPlate/assets/64923970/1e107804-299f-4b08-bb9e-3d6be954f48d" width="750">
 
 ### Recommendation Management Subsystem
-<img src="https://github.com/COS301-SE-2023/FridgeToPlate/assets/64923970/f6bed5ef-bcf2-46d8-a7c8-fbddbecb04f4" width="750">
+<img src="https://github.com/COS301-SE-2023/FridgeToPlate/assets/64923970/8b05c5de-e2aa-463e-ba21-53335135c3f5" width="750">
 
 ### Recipe Creation Management Subsystem
-<img src="https://github.com/COS301-SE-2023/FridgeToPlate/assets/64923970/a343c1dd-64b3-4d58-a60b-b83d76f125d6" width="550">
+<img src="https://github.com/COS301-SE-2023/FridgeToPlate/assets/64923970/4c2b650c-e76d-4c97-ae67-98cc9e1b86ee" width="550">
 
 ### Search Management Subsystem
 <img src="https://github.com/COS301-SE-2023/FridgeToPlate/assets/64923970/235c7857-8a84-4025-aafa-4633bb7605c4" width="750">
 
 ### Recipe Management Subsystem
-<img src="https://github.com/COS301-SE-2023/FridgeToPlate/assets/64923970/42ed18aa-cb80-4ff0-aa27-f7db37077903" width="750">
+<img src="https://github.com/COS301-SE-2023/FridgeToPlate/assets/64923970/a5c5b745-419c-4f2d-b4ce-c9c51c64e448" width="750">
+
+### Notification Management Subsystem
+<img src="https://github.com/COS301-SE-2023/FridgeToPlate/assets/64923970/db92c3f2-c0cb-4424-8aeb-897fec2a05f0" width="750">
+
+### Meal Plan Management Subsystem
+<img src="https://github.com/COS301-SE-2023/FridgeToPlate/assets/64923970/3fca9b6f-1002-430c-98a8-eeedc798a666" width="750">
