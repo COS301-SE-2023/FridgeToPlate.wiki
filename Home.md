@@ -14,5 +14,5 @@ Previous Versions:
 
 Other Documentation:
 * [User Manual](https://github.com/COS301-SE-2023/FridgeToPlate/wiki/User-Manual)
-* [Technical Installation Manual](https://github.com/COS301-SE-2023/FridgeToPlate/wiki/Technical-Installation-Document)
+* [Technical Installation Manual](https://github.com/COS301-SE-2023/FridgeToPlate/wiki/Technical-Installation-Manual)
 * [Coding Standards](https://github.com/COS301-SE-2023/FridgeToPlate/wiki/Coding-Standards)
