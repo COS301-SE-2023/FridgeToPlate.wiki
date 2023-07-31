@@ -23,7 +23,7 @@ Before proceeding with the installation, ensure you have the following software 
 
 ### Installation:
 ***
-To install the system, follow the step-by-step instructions specific to your operating system. Ensure that all prerequisites are met before proceeding with the installation. Simply download the ``````Repository found at this link: [Repo](https://github.com/COS301-SE-2023/FridgeToPlate)
+To install the system, follow the step-by-step instructions specific to your operating system. Ensure that all prerequisites are met before proceeding with the installation. Simply download the Repository found at this link: [Repo](https://github.com/COS301-SE-2023/FridgeToPlate)
 
 Ensure that you have Git installed. You may download Git from the official website found at this link: [Git](https://git-scm.com/).
 
