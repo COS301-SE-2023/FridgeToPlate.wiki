@@ -16,8 +16,7 @@ Specific use cases completed for each demo can be found [here](https://github.co
 1. Recommendation Management:
    1. Add/edit search ingredients
    1. Add ingredients based on barcode
-   1. Display recipes that have specified ingredients
-   1. Display recipes that have one more ingredient than specified
+   1. Display recipe recommendations
    1. Filter recommended recipes
 
 1. Creation Management:
