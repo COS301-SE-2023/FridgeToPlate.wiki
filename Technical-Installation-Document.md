@@ -31,24 +31,26 @@ git clone https://github.com/COS301-SE-2023/FridgeToPlate.git
 Once the download is complete, you will have a local copy of the project.
 
 
-### Deployment/Running:
-***
+## Deployment/Running:
 To run the system, execute the following commands in consecutive order:
 
-#### For the API:
-`npm run start:api`
+### For the API:
+```bash
+npm run start:api
+```
 
-#### For the APP:
-`npm run start:app:dev`
+### For the APP:
+```bash
+npm run start:app:dev
+```
 
+## User Manual
 
-### User Manual
-***
 For comprehensive guidelines on how to utilize the system to its fullest potential, refer to the user manual available at: 
 [User Manual](https://linktr.ee/fridgetoplate).
 
-### Versions:
-***
+## Versions:
+
 The system is built using the following versions of software:
 
 * Spring boot (3.0.6)
