@@ -5,6 +5,8 @@
 * [Architectural Requirements](https://github.com/COS301-SE-2023/FridgeToPlate/wiki/Architectural-Requirements)
 * [Data Models](https://github.com/COS301-SE-2023/FridgeToPlate/wiki/Data-Models)
 * [System Diagrams](https://github.com/COS301-SE-2023/FridgeToPlate/wiki/System-Diagrams)
+
+# Previous SRS Versions
 * [System Requirements Spec v2](https://github.com/COS301-SE-2023/FridgeToPlate/wiki/System-Requirement-Specification-V2)
 * [System Requirements Spec v1](https://github.com/COS301-SE-2023/FridgeToPlate/wiki/System-Requirement-Specification-V1)
 
