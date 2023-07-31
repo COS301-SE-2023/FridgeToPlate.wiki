@@ -46,8 +46,7 @@ npm run start:app:dev
 
 ## User Manual
 
-For comprehensive guidelines on how to utilize the system to its fullest potential, refer to the user manual available at: 
-[User Manual](https://linktr.ee/fridgetoplate).
+For comprehensive guidelines on how to utilize the system to its fullest potential, refer to the [user manual](https://linktr.ee/fridgetoplate).
 
 ## Versions:
 
