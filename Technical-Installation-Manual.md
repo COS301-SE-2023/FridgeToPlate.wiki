@@ -43,7 +43,7 @@ npm install
 ## Deployment/Running:
 
 ### Deployment
-Deployment is automatically triggered upon merge unto main and dev branches via GitHub Actions.
+The deployment process is automatically triggered upon merging into the main and dev branches of the project repository. The deployment workflow harnesses the power of GitHub Actions, facilitating efficient releases of new features and updates. The website is hosted on an Amazon S3 bucket, while the backend is served by an EC2 instance. However, it is essential to note that the system can be deployed on any static hosting platform and server-oriented backend, providing flexibility and scalability for future enhancements.
 
 
 ### Running
