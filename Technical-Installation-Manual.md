@@ -18,11 +18,14 @@ Before proceeding with the installation, ensure you have the following software 
 
 
 ## Installation:
-To install the system, follow the step-by-step instructions specific to your operating system. Ensure that all prerequisites are met before proceeding with the installation. Simply download the Repository found at this link: [Repo](https://github.com/COS301-SE-2023/FridgeToPlate)
+To install the system, follow the step-by-step instructions specific to your operating system. Ensure that all prerequisites are met before proceeding with the installation. 
+
+#### Git Installation
+Simply download the Repository found at this link: [Repo](https://github.com/COS301-SE-2023/FridgeToPlate)
 
 Ensure that you have Git installed. You may download Git from the official website found at this link: [Git](https://git-scm.com/).
 
-Lastly, clone the Repository. This is done by opening the terminal, navigating to the directory where you want to store the project's code. Use the git clone command followed by the repository URL to create a local copy of the repository on your machine. The command should be:
+Subsequently, clone the Repository. This is done by opening the terminal, navigating to the directory where you want to store the project's code. Use the git clone command followed by the repository URL to create a local copy of the repository on your machine. The command should be:
 
 ```bash
 git clone https://github.com/COS301-SE-2023/FridgeToPlate.git
@@ -30,19 +33,32 @@ git clone https://github.com/COS301-SE-2023/FridgeToPlate.git
 
 Once the download is complete, you will have a local copy of the project.
 
+#### Node Module Installation
+In order to run the application, you will need to have node modules installed. Execute the following command to install all node modules:
+```bash
+npm install
+```
+
 
 ## Deployment/Running:
+
+### Deployment
+Deployment is automatically triggered upon merge unto main and dev branches via GitHub Actions.
+
+
+### Running
 To run the system, execute the following commands in consecutive order:
 
-### For the API:
+#### For the API:
 ```bash
 npm run start:api
 ```
 
-### For the APP:
+#### For the APP:
 ```bash
 npm run start:app:dev
 ```
+
 
 ## User Manual
 
