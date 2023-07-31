@@ -4,5 +4,3 @@
 
 ### Spring Boot Classes
 ![Spring Boot Models](https://github.com/COS301-SE-2023/FridgeToPlate/assets/64923970/71c8e9e9-8b28-48b5-ba1b-57a9afa8a775)
-
-## Database Models
