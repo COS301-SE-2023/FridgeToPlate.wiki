@@ -16,25 +16,32 @@ The Login page in an application serves as a secure gateway for users to access 
 
 
 ### Home
+![image](https://github.com/COS301-SE-2023/FridgeToPlate/assets/106514948/54254ff1-663a-4954-a923-3950802beddb)
 
 
 ### Recommend Recipe
-![GenerateRecipePage](https://github.com/COS301-SE-2023/FridgeToPlate/assets/64923970/dab73fed-e95c-40fd-9b7b-b4ecd4cba489)
+![image](https://github.com/COS301-SE-2023/FridgeToPlate/assets/106514948/7d05a1b6-d2e8-4dcf-9784-40c4537a92e4)
+![image](https://github.com/COS301-SE-2023/FridgeToPlate/assets/106514948/26d82ed0-88c2-4552-8b0e-3a2dbd977258)
+![image](https://github.com/COS301-SE-2023/FridgeToPlate/assets/106514948/9b35400d-a8e9-4ec4-9041-2b9323882774)
+
 
 The Recommend Recipes page in a recipe application provides users with personalized culinary suggestions based on the ingredients they enter. By inputting the ingredients they have on hand, users can explore a curated selection of recipes that utilize those ingredients. The page employs a sophisticated recommendation algorithm to analyze the input and generate relevant recipe suggestions. It takes into account factors such as ingredient compatibility, popularity, user ratings, and user preferences. Users can browse through a list of recommended recipes, view their detailed instructions, and even filter the results by various criteria like cuisine type, dietary restrictions, or cooking time. This functionality empowers users to make the most of their available ingredients, discover new and exciting recipes, and embark on delightful culinary adventures.
 
 
 ### Search
+![image](https://github.com/COS301-SE-2023/FridgeToPlate/assets/106514948/ebc1998d-f1c6-4572-8c9e-8cb4148c8b4c)
+![image](https://github.com/COS301-SE-2023/FridgeToPlate/assets/106514948/d64d7851-79c2-4087-8dd4-ee00eb121f42)
+![image](https://github.com/COS301-SE-2023/FridgeToPlate/assets/106514948/3b367e33-8f96-45cf-a11e-cd17090431e2)
 
 
 ### Create Recipe
-![image](https://github.com/COS301-SE-2023/FridgeToPlate/assets/106514948/7fea0e87-fd01-471c-9ae7-fb5ed539de37)
-
+![image](https://github.com/COS301-SE-2023/FridgeToPlate/assets/106514948/e6d1170c-fddd-46fd-8e2f-6b7989d930c4)
+![image](https://github.com/COS301-SE-2023/FridgeToPlate/assets/106514948/8cb3eb85-15d1-4aa0-a60b-09f5bc21aed3)
 
 The Create Recipe page allows users to effortlessly craft and share their culinary creations. With this feature, users can input and organize key details such as recipe name, ingredients, measurements, cooking instructions, and preparation time. They can also specify and upload mouthwatering photos of the dish. The page offers a user-friendly interface, enabling users to easily format and customize their recipes with headings, bullet points, and numbered lists. Additionally, the Create Recipe page include a preview option, allowing users to review and make any necessary adjustments before publishing their delectable recipes for the wider community to discover and enjoy.
 
 
 ### Profile Recipe
-![ProfilePage](https://github.com/COS301-SE-2023/FridgeToPlate/assets/64923970/16cf1aa7-7d99-4c2d-9a6f-361f1832c40b)
+![image](https://github.com/COS301-SE-2023/FridgeToPlate/assets/106514948/9311a7b4-7399-41ea-b5ff-1b8ab82884fa)
 
 The Profile page in an application is a centralized space where users can manage and customize their personal information and preferences. It serves as a hub for users to create and maintain their unique identity within the application. Users can typically update their profile picture, edit their name, provide contact information, and optionally add a bio or description. The page may also include settings for privacy and notification preferences, allowing users to customize their experience according to their preferences. Additionally, the Profile page may provide an overview of the user's activity within the application, such as their recipe collections, favorite recipes, or reviews. By offering a comprehensive and customizable profile management interface, the Profile page empowers users to personalize their experience and establish a unique presence within the application's community.
