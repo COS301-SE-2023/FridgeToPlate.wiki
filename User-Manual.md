@@ -45,6 +45,7 @@ The Create Recipe page allows users to effortlessly craft and share their culina
 ![image](https://github.com/COS301-SE-2023/FridgeToPlate/assets/106514948/9311a7b4-7399-41ea-b5ff-1b8ab82884fa)
 ![image](https://github.com/COS301-SE-2023/FridgeToPlate/assets/106514948/6dedba23-5db2-4a17-ac4e-6e4c9a66d1ed)
 ![image](https://github.com/COS301-SE-2023/FridgeToPlate/assets/106514948/95f00de7-d237-4551-a51a-af4d25d7fe9e)
+
 ![image](https://github.com/COS301-SE-2023/FridgeToPlate/assets/106514948/b79492fe-0b97-43c2-9294-c5ded9543f57)
 ![image](https://github.com/COS301-SE-2023/FridgeToPlate/assets/106514948/b36fa215-75bb-4a44-976e-22c46976029e)
 ![image](https://github.com/COS301-SE-2023/FridgeToPlate/assets/106514948/e6f17e1d-e644-4568-978f-d45447620c63)
