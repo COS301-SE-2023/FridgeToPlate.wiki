@@ -3,7 +3,8 @@ FridgeToPlate is an easy-to-use app that helps you find recipes using the ingred
 
 ## User Pages
 ### Create Recipe
-![CreateRecipe](https://github.com/COS301-SE-2023/FridgeToPlate/assets/64923970/7af3990b-e5e4-489a-aa21-1e6a6a88cad3)
+![image](https://github.com/COS301-SE-2023/FridgeToPlate/assets/106514948/7fea0e87-fd01-471c-9ae7-fb5ed539de37)
+
 
 The Create Recipe page allows users to effortlessly craft and share their culinary creations. With this feature, users can input and organize key details such as recipe name, ingredients, measurements, cooking instructions, and preparation time. They can also specify and upload mouthwatering photos of the dish. The page offers a user-friendly interface, enabling users to easily format and customize their recipes with headings, bullet points, and numbered lists. Additionally, the Create Recipe page include a preview option, allowing users to review and make any necessary adjustments before publishing their delectable recipes for the wider community to discover and enjoy.
 
