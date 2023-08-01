@@ -41,6 +41,12 @@ The Recommend Recipes page in a recipe application provides users with personali
 
 (SPECIFICS OF PAGES)
 
+### Recipe Details
+
+![image](https://github.com/COS301-SE-2023/FridgeToPlate/assets/106514948/4d50ff14-3821-45e2-9c54-91f8b967da11)
+![image](https://github.com/COS301-SE-2023/FridgeToPlate/assets/106514948/095e0514-1624-462f-84ba-d8e9ada9c2b9)
+![image](https://github.com/COS301-SE-2023/FridgeToPlate/assets/106514948/f88a8f8a-3f63-4c59-8879-38590227a5b8)
+
 
 ### Create Recipe
 The Create Recipe page allows users to effortlessly craft and share their culinary creations. With this feature, users can input and organize key details such as recipe name, ingredients, measurements, cooking instructions, and preparation time. They can also specify and upload mouthwatering photos of the dish. The page offers a user-friendly interface, enabling users to easily format and customize their recipes with headings, bullet points, and numbered lists. Additionally, the Create Recipe page include a preview option, allowing users to review and make any necessary adjustments before publishing their delectable recipes for the wider community to discover and enjoy.
