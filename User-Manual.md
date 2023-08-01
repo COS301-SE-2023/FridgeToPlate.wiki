@@ -84,6 +84,7 @@ Allows users to change their password
 
 
 ## Notifications
-The notifications page is meant to enhance the overall user experience by centralizing all the more immediate functionality of the application. This is done by allowing the user an overview of their interactions with other users, specifically the reviews on their created recipes. It also gives an overview of their recommendations from the application based on their preferences and analytics data. These are grouped by General and Recommendations respectfully. 
+The notifications page is meant to enhance the overall user experience by centralizing all the more immediate functionality of the application. This is done by allowing the user an overview of their interactions with other users, specifically the reviews on their created recipes. It also gives an overview of their recommendations from the application based on their preferences and analytics data. These are grouped by General and Recommendations respectfully.
+ 
 ![image](https://github.com/COS301-SE-2023/FridgeToPlate/assets/106514948/6de1995a-66ed-48aa-8f86-b55025b9ad42)
 
