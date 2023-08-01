@@ -43,5 +43,15 @@ The Create Recipe page allows users to effortlessly craft and share their culina
 
 ### Profile Recipe
 ![image](https://github.com/COS301-SE-2023/FridgeToPlate/assets/106514948/9311a7b4-7399-41ea-b5ff-1b8ab82884fa)
+![image](https://github.com/COS301-SE-2023/FridgeToPlate/assets/106514948/6dedba23-5db2-4a17-ac4e-6e4c9a66d1ed)
+![image](https://github.com/COS301-SE-2023/FridgeToPlate/assets/106514948/95f00de7-d237-4551-a51a-af4d25d7fe9e)
+![image](https://github.com/COS301-SE-2023/FridgeToPlate/assets/106514948/b79492fe-0b97-43c2-9294-c5ded9543f57)
+![image](https://github.com/COS301-SE-2023/FridgeToPlate/assets/106514948/b36fa215-75bb-4a44-976e-22c46976029e)
+![image](https://github.com/COS301-SE-2023/FridgeToPlate/assets/106514948/e6f17e1d-e644-4568-978f-d45447620c63)
+
 
 The Profile page in an application is a centralized space where users can manage and customize their personal information and preferences. It serves as a hub for users to create and maintain their unique identity within the application. Users can typically update their profile picture, edit their name, provide contact information, and optionally add a bio or description. The page may also include settings for privacy and notification preferences, allowing users to customize their experience according to their preferences. Additionally, the Profile page may provide an overview of the user's activity within the application, such as their recipe collections, favorite recipes, or reviews. By offering a comprehensive and customizable profile management interface, the Profile page empowers users to personalize their experience and establish a unique presence within the application's community.
+
+## Notifications
+![image](https://github.com/COS301-SE-2023/FridgeToPlate/assets/106514948/6de1995a-66ed-48aa-8f86-b55025b9ad42)
+
