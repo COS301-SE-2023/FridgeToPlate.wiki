@@ -16,7 +16,7 @@ The Login page in an application serves as a secure gateway for users to access 
 
 
 ## Home
-(OVERVIEW OF PAGE)
+The Home page provides Featured Recipes that change according to the time of day. The idea is to showcase recipes that are relevant to the time of day and offer users a selection of recipes that they can prepare for their next meal. In the morning, the Featured Recipes section will display breakfast recipes, such as pancakes, waffles, smoothies, and egg dishes. During the day, the section will display lunch recipes, such as salads, sandwiches, and soups. In the evening, the section will display dinner recipes, such as casseroles, roasts, and pasta dishes. Finally, from 9 pm until 5 am, the section will display snack recipes, such as dips, chips, and finger foods.
 
 ![image](https://github.com/COS301-SE-2023/FridgeToPlate/assets/106514948/54254ff1-663a-4954-a923-3950802beddb)
 
