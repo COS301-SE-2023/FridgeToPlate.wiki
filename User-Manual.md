@@ -44,6 +44,7 @@ The FridgeToPlate offers a delightful variety of recipe categories, each caterin
 The search feature empowers users to find their desired recipes with ease and efficiency. Whether users are in search of a specific dish or simply looking for culinary inspiration, the search function simplifies the process. By allowing users to search recipes by name, they can quickly locate their favorite meals or explore new and exciting dishes. This feature saves time and ensures that users can access the recipes they crave without unnecessary hassle.
 
 ### Recipe Details
+The Recipe Details provides details of are a specific recipe. The details being the name, difficulty, tags, prep time, ingredients, number of servings, a list of ingredients needed for the recipe, the instruction that have to be follow to make the meal, and a review section. The review section allows users to add a review (a rating and description) to the recipe and also see other user's reviews for the recipe.
 
 ![image](https://github.com/COS301-SE-2023/FridgeToPlate/assets/106514948/4d50ff14-3821-45e2-9c54-91f8b967da11)
 ![image](https://github.com/COS301-SE-2023/FridgeToPlate/assets/106514948/095e0514-1624-462f-84ba-d8e9ada9c2b9)
