@@ -2,6 +2,16 @@
 FridgeToPlate is an easy-to-use app that helps you find recipes using the ingredients you already have in your fridge. It uses smart technology to suggest recipes based on your personal preferences and dietary restrictions, so you can cook meals that you'll love. With FridgeToPlate, you can make delicious and healthy food without having to spend a lot of time searching for recipes. 
 
 ## User Pages
+
+### Sign Up Recipe
+![SignupPage](https://github.com/COS301-SE-2023/FridgeToPlate/assets/64923970/87d544e4-37a4-4118-91da-a240c0972f15)
+
+The Sign Up page in an application enables new users to create their accounts and gain access to the application's features and functionalities. It serves as the initial step in the onboarding process, allowing users to register and establish their presence within the application. Users are typically prompted to provide their basic information, such as their name, email address, and a secure password. The page may also include additional fields to capture optional details, such as a profile picture or personal preferences. After submitting the required information, users may receive a verification email or undergo a validation process to ensure the authenticity of their account. The Sign Up page aims to provide a smooth and intuitive user experience, guiding new users through the registration process and welcoming them into the application's community.
+
+### Login Recipe
+![LoginPage](https://github.com/COS301-SE-2023/FridgeToPlate/assets/64923970/5ec89340-f5c4-4ef7-b26d-41c35c51b014)
+The Login page in an application serves as a secure gateway for users to access their personalized accounts and enjoy a range of features and functionalities. Users are prompted to enter their credentials, typically a username or email address and a password, to authenticate their identity. The login process ensures that only authorized users can access their private information and interact with personalized settings and data. The page may also offer additional features such as password reset options or the ability to link social media accounts for a seamless login experience. With a user-friendly interface, the Login page provides a safe and convenient way for users to access their accounts and access the full suite of features and services provided by the application.
+
 ### Create Recipe
 ![image](https://github.com/COS301-SE-2023/FridgeToPlate/assets/106514948/7fea0e87-fd01-471c-9ae7-fb5ed539de37)
 
@@ -13,16 +23,7 @@ The Create Recipe page allows users to effortlessly craft and share their culina
 
 The Recommend Recipes page in a recipe application provides users with personalized culinary suggestions based on the ingredients they enter. By inputting the ingredients they have on hand, users can explore a curated selection of recipes that utilize those ingredients. The page employs a sophisticated recommendation algorithm to analyze the input and generate relevant recipe suggestions. It takes into account factors such as ingredient compatibility, popularity, user ratings, and user preferences. Users can browse through a list of recommended recipes, view their detailed instructions, and even filter the results by various criteria like cuisine type, dietary restrictions, or cooking time. This functionality empowers users to make the most of their available ingredients, discover new and exciting recipes, and embark on delightful culinary adventures.
 
-### Login Recipe
-![LoginPage](https://github.com/COS301-SE-2023/FridgeToPlate/assets/64923970/5ec89340-f5c4-4ef7-b26d-41c35c51b014)
-The Login page in an application serves as a secure gateway for users to access their personalized accounts and enjoy a range of features and functionalities. Users are prompted to enter their credentials, typically a username or email address and a password, to authenticate their identity. The login process ensures that only authorized users can access their private information and interact with personalized settings and data. The page may also offer additional features such as password reset options or the ability to link social media accounts for a seamless login experience. With a user-friendly interface, the Login page provides a safe and convenient way for users to access their accounts and access the full suite of features and services provided by the application.
-
 ### Profile Recipe
 ![ProfilePage](https://github.com/COS301-SE-2023/FridgeToPlate/assets/64923970/16cf1aa7-7d99-4c2d-9a6f-361f1832c40b)
 
 The Profile page in an application is a centralized space where users can manage and customize their personal information and preferences. It serves as a hub for users to create and maintain their unique identity within the application. Users can typically update their profile picture, edit their name, provide contact information, and optionally add a bio or description. The page may also include settings for privacy and notification preferences, allowing users to customize their experience according to their preferences. Additionally, the Profile page may provide an overview of the user's activity within the application, such as their recipe collections, favorite recipes, or reviews. By offering a comprehensive and customizable profile management interface, the Profile page empowers users to personalize their experience and establish a unique presence within the application's community.
-
-### Sign Up Recipe
-![SignupPage](https://github.com/COS301-SE-2023/FridgeToPlate/assets/64923970/87d544e4-37a4-4118-91da-a240c0972f15)
-
-The Sign Up page in an application enables new users to create their accounts and gain access to the application's features and functionalities. It serves as the initial step in the onboarding process, allowing users to register and establish their presence within the application. Users are typically prompted to provide their basic information, such as their name, email address, and a secure password. The page may also include additional fields to capture optional details, such as a profile picture or personal preferences. After submitting the required information, users may receive a verification email or undergo a validation process to ensure the authenticity of their account. The Sign Up page aims to provide a smooth and intuitive user experience, guiding new users through the registration process and welcoming them into the application's community.
