@@ -8,10 +8,12 @@ FridgeToPlate is an easy-to-use app that helps you find recipes using the ingred
 
 The Sign Up page in an application enables new users to create their accounts and gain access to the application's features and functionalities. It serves as the initial step in the onboarding process, allowing users to register and establish their presence within the application. Users are typically prompted to provide their basic information, such as their name, email address, and a secure password. The page may also include additional fields to capture optional details, such as a profile picture or personal preferences. After submitting the required information, users may receive a verification email or undergo a validation process to ensure the authenticity of their account. The Sign Up page aims to provide a smooth and intuitive user experience, guiding new users through the registration process and welcoming them into the application's community.
 
+
 ### Login Recipe
 ![LoginPage](https://github.com/COS301-SE-2023/FridgeToPlate/assets/64923970/5ec89340-f5c4-4ef7-b26d-41c35c51b014)
 
 The Login page in an application serves as a secure gateway for users to access their personalized accounts and enjoy a range of features and functionalities. Users are prompted to enter their credentials, typically a username or email address and a password, to authenticate their identity. The login process ensures that only authorized users can access their private information and interact with personalized settings and data. The page may also offer additional features such as password reset options or the ability to link social media accounts for a seamless login experience. With a user-friendly interface, the Login page provides a safe and convenient way for users to access their accounts and access the full suite of features and services provided by the application.
+
 
 ### Home
 
@@ -21,6 +23,7 @@ The Login page in an application serves as a secure gateway for users to access 
 
 The Recommend Recipes page in a recipe application provides users with personalized culinary suggestions based on the ingredients they enter. By inputting the ingredients they have on hand, users can explore a curated selection of recipes that utilize those ingredients. The page employs a sophisticated recommendation algorithm to analyze the input and generate relevant recipe suggestions. It takes into account factors such as ingredient compatibility, popularity, user ratings, and user preferences. Users can browse through a list of recommended recipes, view their detailed instructions, and even filter the results by various criteria like cuisine type, dietary restrictions, or cooking time. This functionality empowers users to make the most of their available ingredients, discover new and exciting recipes, and embark on delightful culinary adventures.
 
+
 ### Search
 
 
@@ -29,6 +32,7 @@ The Recommend Recipes page in a recipe application provides users with personali
 
 
 The Create Recipe page allows users to effortlessly craft and share their culinary creations. With this feature, users can input and organize key details such as recipe name, ingredients, measurements, cooking instructions, and preparation time. They can also specify and upload mouthwatering photos of the dish. The page offers a user-friendly interface, enabling users to easily format and customize their recipes with headings, bullet points, and numbered lists. Additionally, the Create Recipe page include a preview option, allowing users to review and make any necessary adjustments before publishing their delectable recipes for the wider community to discover and enjoy.
+
 
 ### Profile Recipe
 ![ProfilePage](https://github.com/COS301-SE-2023/FridgeToPlate/assets/64923970/16cf1aa7-7d99-4c2d-9a6f-361f1832c40b)
