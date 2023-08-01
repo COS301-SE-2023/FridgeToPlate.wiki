@@ -30,7 +30,8 @@ The Recommend Recipes page in a recipe application provides users with personali
 
 
 ## Search
-(OVERVIEW OF PAGE)
+The platform provides users with a seamless and engaging recipe search experience, allowing them to effortlessly find their desired dishes by name. Moreover, the Search Page enhances this process by offering a wide array of recipe categories, catering to diverse tastes and culinary preferences. Users can easily explore categories like lunch, breakfast, dinner, snack, and dessert, ensuring they find recipes suitable for various meal times and occasions. The platform's thoughtful categorization ensures that users can navigate with ease and discover exciting new culinary possibilities for every part of their day. Additionally, the Recipe Recommendation feature offers personalized recipes based on the ingredients available in users' fridges, making their cooking journey even more enjoyable and efficient.
+
 ### Category Search
 ![image](https://github.com/COS301-SE-2023/FridgeToPlate/assets/106514948/ebc1998d-f1c6-4572-8c9e-8cb4148c8b4c)
 ![image](https://github.com/COS301-SE-2023/FridgeToPlate/assets/106514948/d64d7851-79c2-4087-8dd4-ee00eb121f42)
