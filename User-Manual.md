@@ -4,13 +4,13 @@ FridgeToPlate is an easy-to-use app that helps you find recipes using the ingred
 ## User Pages
 
 ### Sign Up Recipe
-![image](https://github.com/COS301-SE-2023/FridgeToPlate/assets/106514948/490cf849-460c-40b3-ba8d-0f689ff5735b)
+![image](https://github.com/COS301-SE-2023/FridgeToPlate/assets/106514948/f380fd90-916d-4c1f-a990-a8b2275b1280)
 
 The Sign Up page in an application enables new users to create their accounts and gain access to the application's features and functionalities. It serves as the initial step in the onboarding process, allowing users to register and establish their presence within the application. Users are typically prompted to provide their basic information, such as their name, email address, and a secure password. The page may also include additional fields to capture optional details, such as a profile picture or personal preferences. After submitting the required information, users may receive a verification email or undergo a validation process to ensure the authenticity of their account. The Sign Up page aims to provide a smooth and intuitive user experience, guiding new users through the registration process and welcoming them into the application's community.
 
 
 ### Login Recipe
-![image](https://github.com/COS301-SE-2023/FridgeToPlate/assets/106514948/c2eda882-2a04-448f-a5ca-325b0606effe)
+![image](https://github.com/COS301-SE-2023/FridgeToPlate/assets/106514948/7215a575-c2b2-4a33-9a3e-b825d499b875)
 
 The Login page in an application serves as a secure gateway for users to access their personalized accounts and enjoy a range of features and functionalities. Users are prompted to enter their credentials, typically a username or email address and a password, to authenticate their identity. The login process ensures that only authorized users can access their private information and interact with personalized settings and data. The page may also offer additional features such as password reset options or the ability to link social media accounts for a seamless login experience. With a user-friendly interface, the Login page provides a safe and convenient way for users to access their accounts and access the full suite of features and services provided by the application.
 
