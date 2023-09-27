@@ -8,8 +8,8 @@
     - 4.1 **Testing Objectives**
     - 4.2 **Responsibilities**
     - 4.3 **Test Environment**
-    - 4.4 **Testing Process**
-    - 4.5 **Types of Testing**
+    - 4.4 **Types of Testing**
+    - 4.5 **Deployment**
     - 4.6 **Defect Management**
     - 4.7 **Documentation**
     - 4.8 **Continuous Improvement**
@@ -18,7 +18,7 @@
 
 ## 1. Introduction
 
-This Software Testing Policy outlines the quality assurance and testing procedures for "FridgeToPlate," our software product developed as part of our final year computer science capstone project at Spice Girls Inc. It is designed to ensure the successful development and testing of FridgeToPlate, reflecting industry-standard practices and methodologies.
+This Software Testing Policy outlines the quality assurance and testing procedures for FridgeToPlate, our software product developed as part of our final year computer science capstone project at Spice Girls Inc. It is designed to ensure the successful development and testing of FridgeToPlate, reflecting industry-standard practices and methodologies.
 
 ## 2. Purpose
 
@@ -35,7 +35,7 @@ The purpose of this policy is to:
 
 ## 3. Scope
 
-This policy applies exclusively to the development and testing of "FridgeToPlate," our final year computer science capstone project at Spice Girls Inc. It covers all stages of the project, including design, development, testing, and documentation.
+This policy applies exclusively to the development and testing of FridgeToPlate, our final year computer science capstone project at Spice Girls Inc. It covers all stages of the project, including design, development, testing, and documentation.
 
 ## 4. Policy Statements
 
@@ -77,11 +77,7 @@ Our test environment, coupled with GitHub Actions, enables us to maintain a robu
 
 Please refer to our [GitHub Actions](https://github.com/COS301-SE-2023/FridgeToPlate/actions) for more information.
 
-### 4.4 Testing Process
-
-We follow a structured testing process for FridgeToPlate that includes test planning, test design, test execution, and test reporting. This process will be customized to meet the specific needs of our capstone project and documented accordingly.
-
-### 4.5 Types of Testing
+### 4.4 Types of Testing
 
 #### Unit Testing
 
@@ -100,7 +96,7 @@ Our unit testing efforts are essential for verifying the correctness and functio
 <img width="424" alt="image" src="https://github.com/COS301-SE-2023/FridgeToPlate/assets/102551253/44a13721-0a46-4e75-a8d0-9639887301b0">
 <img width="387" alt="image" src="https://github.com/COS301-SE-2023/FridgeToPlate/assets/102551253/c46882a2-0f15-45cd-a5ec-78f8c4c6b4da">
 
-### 4.6 Deployment
+### 4.5 Deployment
 
 After all tests have passed, the application is then prepared for deployment. We maintain two distinct deployment environments:
 
@@ -110,17 +106,17 @@ After all tests have passed, the application is then prepared for deployment. We
 
 Please refer to our [deployment environments](https://github.com/COS301-SE-2023/FridgeToPlate/deployments) for further details.
 
-### 4.7 Defect Management
+### 4.6 Defect Management
 
 Defects identified during testing will
 e documented, prioritized, and tracked throughout the FridgeToPlate development process. Procedures for defect resolution and retesting will be established.
 
 
-### 4.8 Documentation
+### 4.7 Documentation
 
 All testing activities for FridgeToPlate, including test plans, test cases, test results, and defect reports, will be documented comprehensively to ensure transparency and accountability.
 
-### 4.9 Continuous Improvement
+### 4.8 Continuous Improvement
 
 We will regularly review and improve our testing processes for FridgeToPlate to adapt to project-specific needs and evolving best practices.
 
