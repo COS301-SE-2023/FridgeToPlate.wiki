@@ -7,10 +7,10 @@
 4. **Policy Statements**
     - 4.1 **Testing Objectives**
     - 4.2 **Responsibilities**
-    - 4.3 **Testing Process**
-    - 4.4 **Types of Testing**
-    - 4.5 **Defect Management**
-    - 4.6 **Test Environment**
+    - 4.3 **Test Environment**
+    - 4.4 **Testing Process**
+    - 4.5 **Types of Testing**
+    - 4.6 **Defect Management**
     - 4.7 **Documentation**
     - 4.8 **Continuous Improvement**
 5. **Compliance**
@@ -55,16 +55,29 @@ Our testing objectives for FridgeToPlate are as follows:
 - **Project Lead**: Oversee the testing process and allocate resources effectively.
 - **Team Members**: Collaborate on test cases, provide feedback, and assist in defect reporting for FridgeToPlate.
 
-### 4.3 Testing Process
+### 4.3 Test Environment
 
-We will follow a structured testing process for FridgeToPlate that includes test planning, test design, test execution, and test reporting. This process will be customized to meet the specific needs of our capstone project and documented accordingly.
+We maintain a dedicated test environment for FridgeToPlate that mirrors the production environment as closely as possible to ensure accurate and reliable testing.
 
 Here are the GitHub Actions Jobs
 
 <img width="341" alt="image" src="https://github.com/COS301-SE-2023/FridgeToPlate/assets/102551253/a46efa9b-843d-4c50-9ad6-7624a92bff27">
 
 
-### 4.4 Types of Testing
+Here is a some snapshots of our GitHub Actions [CI/CD Workflows](https://github.com/COS301-SE-2023/FridgeToPlate/actions)
+
+
+<img width="160" alt="image" src="https://github.com/COS301-SE-2023/FridgeToPlate/assets/102551253/35edc19e-cd71-4817-927f-805ea4371292">
+
+Here we look some snapshots of running workflows
+
+<img width="501" alt="image" src="https://github.com/COS301-SE-2023/FridgeToPlate/assets/102551253/c81fd52d-57df-44a4-9bf5-84cd4f3d9621">
+
+### 4.4 Testing Process
+
+We will follow a structured testing process for FridgeToPlate that includes test planning, test design, test execution, and test reporting. This process will be customized to meet the specific needs of our capstone project and documented accordingly.
+
+### 4.5 Types of Testing
 
 - Unit Testing 
 
@@ -72,17 +85,15 @@ For unit testing, we used [Jest Framework](https://jestjs.io)
 <img width="428" alt="image" src="https://github.com/COS301-SE-2023/FridgeToPlate/assets/102551253/7cca7cb6-f2ce-4333-99b7-52d9bebeece2">
 
 
-- End-To-End Testing ([Cypress]()https://www.cypress.io)
+- End-To-End Testing ([Cypress](https://www.cypress.io)
 <img width="424" alt="image" src="https://github.com/COS301-SE-2023/FridgeToPlate/assets/102551253/44a13721-0a46-4e75-a8d0-9639887301b0">
 <img width="387" alt="image" src="https://github.com/COS301-SE-2023/FridgeToPlate/assets/102551253/c46882a2-0f15-45cd-a5ec-78f8c4c6b4da">
 
-### 4.5 Defect Management
+### 4.6 Defect Management
 
-Defects identified during testing will be documented, prioritized, and tracked throughout the FridgeToPlate development process. Procedures for defect resolution and retesting will be established.
+Defects identified during testing will
+e documented, prioritized, and tracked throughout the FridgeToPlate development process. Procedures for defect resolution and retesting will be established.
 
-### 4.6 Test Environment
-
-We maintain a dedicated test environment for FridgeToPlate that mirrors the production environment as closely as possible to ensure accurate and reliable testing.
 
 ### 4.7 Documentation
 
