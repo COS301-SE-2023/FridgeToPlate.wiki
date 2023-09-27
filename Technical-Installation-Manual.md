@@ -1,23 +1,23 @@
-## Introduction:
+## Introduction
 
 The system is built using an Angular frontend and a Spring Boot backend. It leverages the power of Angular for the user interface and Spring Boot to handle server-side processing. UI components are carefully designed using Ionic, while Tailwind CSS adds finesse to our styling needs, creating a visually appealing and intuitive interface. The backend is fortified with Amazon AWS services like Cognito, S3, and DynamoDB, among others, providing a secure and scalable foundation for the system.
 
 
-## Prerequisites:
+## Prerequisites:=
 Before proceeding with the installation, ensure you have the following software installed:
 
-### Frontend:
-#### Node.js: 
+### Frontend
+#### Node.js
 
 * Install Node.js from the official website: [Node.js Download](https://nodejs.org/en/download).
 
-### Backend:
-#### Java:
+### Backend
+#### Java
 
 * Install Java from the official Oracle website: [Java Download](https://www.oracle.com/za/java/technologies/downloads/#java17).
 
 
-## Installation:
+## Installation
 To install the system, follow the step-by-step instructions specific to your operating system. Ensure that all prerequisites are met before proceeding with the installation. 
 
 #### Git Installation
@@ -40,7 +40,7 @@ npm install
 ```
 
 
-## Deployment/Running:
+## Deployment/Running
 
 ### Deployment
 The deployment process is automatically triggered upon merging into the main and dev branches of the project repository. The deployment workflow harnesses the power of GitHub Actions, facilitating efficient releases of new features and updates. The website is hosted on an Amazon S3 bucket, while the backend is served by an EC2 instance. However, it is essential to note that the system can be deployed on any static hosting platform and server-oriented backend, providing flexibility and scalability for future enhancements.
@@ -49,12 +49,12 @@ The deployment process is automatically triggered upon merging into the main and
 ### Running
 To run the system, execute the following commands in consecutive order:
 
-#### For the API:
+#### For the API
 ```bash
 npm run start:api
 ```
 
-#### For the APP:
+#### For the APP
 ```bash
 npm run start:app:dev
 ```
@@ -64,7 +64,7 @@ npm run start:app:dev
 
 For comprehensive guidelines on how to utilize the system to its fullest potential, refer to the [user manual](https://linktr.ee/fridgetoplate).
 
-## Versions:
+## Versions
 
 The system is built using the following versions of software:
 
