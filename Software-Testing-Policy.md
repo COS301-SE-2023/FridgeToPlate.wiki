@@ -57,49 +57,70 @@ Our testing objectives for FridgeToPlate are as follows:
 
 ### 4.3 Test Environment
 
-We maintain a dedicated test environment for FridgeToPlate that mirrors the production environment as closely as possible to ensure accurate and reliable testing.
+We maintain a dedicated test environment for "FridgeToPlate" that meticulously mirrors the production environment as closely as possible. This ensures that our testing efforts are accurate, reliable, and aligned with real-world conditions.
 
-Here are the GitHub Actions Jobs
+#### GitHub Actions Jobs
 
-<img width="341" alt="image" src="https://github.com/COS301-SE-2023/FridgeToPlate/assets/102551253/a46efa9b-843d-4c50-9ad6-7624a92bff27">
+- **GitHub Actions Jobs**: We use GitHub Actions to automate and streamline our Continuous Integration and Continuous Deployment (CI/CD) processes. These jobs are instrumental in running automated tests, validating code changes, and preparing our software for deployment. You can view our GitHub Actions Jobs [here](https://github.com/COS301-SE-2023/FridgeToPlate/actions).
 
+![GitHub Actions Jobs](https://github.com/COS301-SE-2023/FridgeToPlate/assets/102551253/a46efa9b-843d-4c50-9ad6-7624a92bff27)
 
-Here is a some snapshots of our GitHub Actions [CI/CD Workflows](https://github.com/COS301-SE-2023/FridgeToPlate/actions)
+#### CI/CD Workflows
 
+- **CI/CD Workflows**: Our CI/CD workflows ensure that code changes are thoroughly tested and integrated seamlessly. These workflows encompass unit testing, integration testing, and deployment processes. Snapshots of some of our running CI/CD workflows can be viewed below.
 
-<img width="160" alt="image" src="https://github.com/COS301-SE-2023/FridgeToPlate/assets/102551253/35edc19e-cd71-4817-927f-805ea4371292">
+![CI/CD Workflows](https://github.com/COS301-SE-2023/FridgeToPlate/assets/102551253/35edc19e-cd71-4817-927f-805ea4371292)
 
-Here we look at snapshots of some of the running workflows
+![Running Workflows](https://github.com/COS301-SE-2023/FridgeToPlate/assets/102551253/c81fd52d-57df-44a4-9bf5-84cd4f3d9621)
 
-<img width="501" alt="image" src="https://github.com/COS301-SE-2023/FridgeToPlate/assets/102551253/c81fd52d-57df-44a4-9bf5-84cd4f3d9621">
+Our test environment, coupled with GitHub Actions, enables us to maintain a robust and efficient testing and deployment process for FridgeToPlate, ensuring the reliability and quality of our software.
+
+Please refer to our [GitHub Actions](https://github.com/COS301-SE-2023/FridgeToPlate/actions) for more information.
 
 ### 4.4 Testing Process
 
-We will follow a structured testing process for FridgeToPlate that includes test planning, test design, test execution, and test reporting. This process will be customized to meet the specific needs of our capstone project and documented accordingly.
+We follow a structured testing process for FridgeToPlate that includes test planning, test design, test execution, and test reporting. This process will be customized to meet the specific needs of our capstone project and documented accordingly.
 
 ### 4.5 Types of Testing
 
-- Unit Testing 
+#### Unit Testing
 
-For unit testing, we used [Jest Framework](https://jestjs.io)
-<img width="428" alt="image" src="https://github.com/COS301-SE-2023/FridgeToPlate/assets/102551253/7cca7cb6-f2ce-4333-99b7-52d9bebeece2">
+- **Framework**: For unit testing, we employ the [Jest Framework](https://jestjs.io).
+
+  ![Jest Framework](https://github.com/COS301-SE-2023/FridgeToPlate/assets/102551253/7cca7cb6-f2ce-4333-99b7-52d9bebeece2)
+
+- **Test Coverage**: To monitor and assess our unit testing coverage, we utilize the [CodeCov Framework](https://about.codecov.io/). You can view our 
+ current test coverage status on [CodeCov](https://app.codecov.io/gh/COS301-SE-2023/FridgeToPlate).
+
+Our unit testing efforts are essential for verifying the correctness and functionality of individual components within our software, ensuring their reliability and robustness.
 
 
 - End-To-End Testing ([Cypress](https://www.cypress.io)
+
 <img width="424" alt="image" src="https://github.com/COS301-SE-2023/FridgeToPlate/assets/102551253/44a13721-0a46-4e75-a8d0-9639887301b0">
 <img width="387" alt="image" src="https://github.com/COS301-SE-2023/FridgeToPlate/assets/102551253/c46882a2-0f15-45cd-a5ec-78f8c4c6b4da">
 
-### 4.6 Defect Management
+### 4.6 Deployment
+
+After all tests have passed, the application is then prepared for deployment. We maintain two distinct deployment environments:
+
+- **Production**: The Production environment serves as the live operational platform for our software products. This is where the final, thoroughly tested version of our software is deployed for use by our clients and end-users. The Production environment is meticulously maintained to ensure high availability, stability, and security to minimize any disruptions for end-users.
+
+- **Development**: The Development environment is a dedicated space where software development and testing activities are conducted. It serves as the primary workspace for our Development and Testing teams. Here, new features and enhancements are designed, coded, and tested before being promoted to the Production environment. The Development environment allows for controlled testing and validation without affecting the live system.
+
+Please refer to our [deployment environments](https://github.com/COS301-SE-2023/FridgeToPlate/deployments) for further details.
+
+### 4.7 Defect Management
 
 Defects identified during testing will
 e documented, prioritized, and tracked throughout the FridgeToPlate development process. Procedures for defect resolution and retesting will be established.
 
 
-### 4.7 Documentation
+### 4.8 Documentation
 
 All testing activities for FridgeToPlate, including test plans, test cases, test results, and defect reports, will be documented comprehensively to ensure transparency and accountability.
 
-### 4.8 Continuous Improvement
+### 4.9 Continuous Improvement
 
 We will regularly review and improve our testing processes for FridgeToPlate to adapt to project-specific needs and evolving best practices.
 
