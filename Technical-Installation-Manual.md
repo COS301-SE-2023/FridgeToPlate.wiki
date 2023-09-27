@@ -3,7 +3,7 @@
 The system is built using an Angular frontend and a Spring Boot backend. It leverages the power of Angular for the user interface and Spring Boot to handle server-side processing. UI components are carefully designed using Ionic, while Tailwind CSS adds finesse to our styling needs, creating a visually appealing and intuitive interface. The backend is fortified with Amazon AWS services like Cognito, S3, and DynamoDB, among others, providing a secure and scalable foundation for the system.
 
 
-## Prerequisites:=
+## Prerequisites
 Before proceeding with the installation, ensure you have the following software installed:
 
 ### Frontend
