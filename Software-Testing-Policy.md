@@ -59,13 +59,23 @@ Our testing objectives for FridgeToPlate are as follows:
 
 We will follow a structured testing process for FridgeToPlate that includes test planning, test design, test execution, and test reporting. This process will be customized to meet the specific needs of our capstone project and documented accordingly.
 
+Here are the GitHub Actions Jobs
+<img width="341" alt="image" src="https://github.com/COS301-SE-2023/FridgeToPlate/assets/102551253/a46efa9b-843d-4c50-9ad6-7624a92bff27">
+
+
 ### 4.4 Types of Testing
 
-We will conduct various types of testing for FridgeToPlate, including but not limited to:
-- Unit Testing
-- Integration Testing
-- System Testing
-- User Acceptance Testing
+- Unit Testing 
+
+For unit testing, we used [Jest Framework](https://jestjs.io)
+<img width="428" alt="image" src="https://github.com/COS301-SE-2023/FridgeToPlate/assets/102551253/7cca7cb6-f2ce-4333-99b7-52d9bebeece2">
+
+
+- End-To-End Testing ([Cypress]()https://www.cypress.io)
+<img width="424" alt="image" src="https://github.com/COS301-SE-2023/FridgeToPlate/assets/102551253/44a13721-0a46-4e75-a8d0-9639887301b0">
+<img width="387" alt="image" src="https://github.com/COS301-SE-2023/FridgeToPlate/assets/102551253/c46882a2-0f15-45cd-a5ec-78f8c4c6b4da">
+
+
 
 ### 4.5 Defect Management
 
