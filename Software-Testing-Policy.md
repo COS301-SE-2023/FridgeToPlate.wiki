@@ -60,6 +60,7 @@ Our testing objectives for FridgeToPlate are as follows:
 We will follow a structured testing process for FridgeToPlate that includes test planning, test design, test execution, and test reporting. This process will be customized to meet the specific needs of our capstone project and documented accordingly.
 
 Here are the GitHub Actions Jobs
+
 <img width="341" alt="image" src="https://github.com/COS301-SE-2023/FridgeToPlate/assets/102551253/a46efa9b-843d-4c50-9ad6-7624a92bff27">
 
 
