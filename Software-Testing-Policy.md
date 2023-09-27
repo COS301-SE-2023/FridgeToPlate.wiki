@@ -75,15 +75,13 @@ For unit testing, we used [Jest Framework](https://jestjs.io)
 <img width="424" alt="image" src="https://github.com/COS301-SE-2023/FridgeToPlate/assets/102551253/44a13721-0a46-4e75-a8d0-9639887301b0">
 <img width="387" alt="image" src="https://github.com/COS301-SE-2023/FridgeToPlate/assets/102551253/c46882a2-0f15-45cd-a5ec-78f8c4c6b4da">
 
-
-
 ### 4.5 Defect Management
 
 Defects identified during testing will be documented, prioritized, and tracked throughout the FridgeToPlate development process. Procedures for defect resolution and retesting will be established.
 
 ### 4.6 Test Environment
 
-We will maintain a dedicated test environment for FridgeToPlate that mirrors the production environment as closely as possible to ensure accurate and reliable testing.
+We maintain a dedicated test environment for FridgeToPlate that mirrors the production environment as closely as possible to ensure accurate and reliable testing.
 
 ### 4.7 Documentation
 
