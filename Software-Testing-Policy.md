@@ -1,24 +1,8 @@
-## Table of Contents
-1. **Introduction**
-2. **Purpose**
-3. **Scope**
-4. **Policy Statements**
-    - 4.1 **Testing Objectives**
-    - 4.2 **Responsibilities**
-    - 4.3 **Test Environment**
-    - 4.4 **Types of Testing**
-    - 4.5 **Deployment**
-    - 4.6 **Defect Management**
-    - 4.7 **Documentation**
-    - 4.8 **Continuous Improvement**
-5. **Compliance**
-6. **Review and Revision**
-
-## 1. Introduction
+## Introduction
 
 This Software Testing Policy outlines the quality assurance and testing procedures for FridgeToPlate, our software product developed as part of our final year computer science capstone project at Spice Girls Inc. It is designed to ensure the successful development and testing of FridgeToPlate, reflecting industry-standard practices and methodologies.
 
-## 2. Purpose
+## Purpose
 
 The purpose of this policy is to:
 
@@ -31,13 +15,13 @@ The purpose of this policy is to:
 - Establish documentation standards tailored to FridgeToPlate.
 - Promote continuous improvement in our software testing practices for FridgeToPlate.
 
-## 3. Scope
+## Scope
 
 This policy applies exclusively to the development and testing of FridgeToPlate, our final year computer science capstone project at Spice Girls Inc. It covers all stages of the project, including design, development, testing, and documentation.
 
-## 4. Policy Statements
+## Policy Statements
 
-### 4.1 Testing Objectives
+### Testing Objectives
 
 Our testing objectives for FridgeToPlate are as follows:
 
@@ -46,14 +30,14 @@ Our testing objectives for FridgeToPlate are as follows:
 - To ensure the software meets high-quality standards, enhancing the user experience.
 - To validate that FridgeToPlate meets the goals and objectives of our client.
 
-### 4.2 Responsibilities
+### Responsibilities
 
 - **Development Team**: Develop FridgeToPlate in accordance with the project requirements and coding standards.
 - **Testing Team**: Plan, design, and execute tests to verify FridgeToPlate's functionality and reliability.
 - **Project Lead**: Oversee the testing process and allocate resources effectively.
 - **Team Members**: Collaborate on test cases, provide feedback, and assist in defect reporting for FridgeToPlate.
 
-### 4.3 Test Environment
+### Test Environment
 
 We maintain a dedicated test environment for "FridgeToPlate" that meticulously mirrors the production environment as closely as possible. This ensures that our testing efforts are accurate, reliable, and aligned with real-world conditions.
 
@@ -104,24 +88,24 @@ After all tests have passed, the application is then prepared for deployment. We
 
 Please refer to our [deployment environments](https://github.com/COS301-SE-2023/FridgeToPlate/deployments) for further details.
 
-### 4.6 Defect Management
+### Defect Management
 
 Defects identified during testing will
 e documented, prioritized, and tracked throughout the FridgeToPlate development process. Procedures for defect resolution and retesting will be established.
 
 
-### 4.7 Documentation
+### Documentation
 
 All testing activities for FridgeToPlate, including test plans, test cases, test results, and defect reports, will be documented comprehensively to ensure transparency and accountability.
 
-### 4.8 Continuous Improvement
+### Continuous Improvement
 
 We will regularly review and improve our testing processes for FridgeToPlate to adapt to project-specific needs and evolving best practices.
 
-## 5. Compliance
+## Compliance
 
 All team members involved in software testing for FridgeToPlate are expected to comply with this policy. Non-compliance may impact the success of our capstone project.
 
-## 6. Review and Revision
+## Review and Revision
 
 This policy will be reviewed periodically to ensure its relevance and effectiveness in the context of FridgeToPlate development. Revisions will be made as necessary to reflect changes in project requirements, technology, and industry best practices.
