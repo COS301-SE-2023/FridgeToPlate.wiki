@@ -69,7 +69,7 @@ Here is a some snapshots of our GitHub Actions [CI/CD Workflows](https://github.
 
 <img width="160" alt="image" src="https://github.com/COS301-SE-2023/FridgeToPlate/assets/102551253/35edc19e-cd71-4817-927f-805ea4371292">
 
-Here we look some snapshots of running workflows
+Here we look at snapshots of some of the running workflows
 
 <img width="501" alt="image" src="https://github.com/COS301-SE-2023/FridgeToPlate/assets/102551253/c81fd52d-57df-44a4-9bf5-84cd4f3d9621">
 
