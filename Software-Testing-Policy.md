@@ -1,5 +1,3 @@
-# FridgeToPlate Software Testing Policy
-
 ## Table of Contents
 1. **Introduction**
 2. **Purpose**
