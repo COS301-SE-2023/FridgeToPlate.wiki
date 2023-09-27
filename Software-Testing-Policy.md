@@ -72,11 +72,18 @@ Please refer to our [GitHub Actions](https://github.com/COS301-SE-2023/FridgeToP
 
 Our unit testing efforts are essential for verifying the correctness and functionality of individual components within our software, ensuring their reliability and robustness.
 
+#### End-To-End Testing
 
-- End-To-End Testing ([Cypress](https://www.cypress.io)
+- **Framework**: For End-To-End Testing, we utilize the [Cypress Framework](https://www.cypress.io). Cypress is instrumental in ensuring that our entire software application functions seamlessly from end to end.
 
-<img width="424" alt="image" src="https://github.com/COS301-SE-2023/FridgeToPlate/assets/102551253/44a13721-0a46-4e75-a8d0-9639887301b0">
-<img width="387" alt="image" src="https://github.com/COS301-SE-2023/FridgeToPlate/assets/102551253/c46882a2-0f15-45cd-a5ec-78f8c4c6b4da">
+  ![Cypress Framework](https://github.com/COS301-SE-2023/FridgeToPlate/assets/102551253/44a13721-0a46-4e75-a8d0-9639887301b0)
+
+- **Visual Validation**: In addition to functional testing, we incorporate visual validation into our End-To-End Testing process. Visual validation ensures that the user interface (UI) components of our application remain consistent and visually appealing across different scenarios.
+
+  ![Visual Validation](https://github.com/COS301-SE-2023/FridgeToPlate/assets/102551253/c46882a2-0f15-45cd-a5ec-78f8c4c6b4da)
+
+End-To-End Testing with Cypress helps us validate the complete functionality and user experience of our software, ensuring that it performs as expected in real-world scenarios.
+
 
 ### 4.5 Deployment
 
