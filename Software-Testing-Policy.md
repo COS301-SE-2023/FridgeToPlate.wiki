@@ -84,12 +84,44 @@ Our unit testing efforts are essential for verifying the correctness and functio
 
 End-To-End Testing with Cypress helps us validate the complete functionality and user experience of our software, ensuring that it performs as expected in real-world scenarios.
 
+#### Perfomance Testing
+To assess and optimize the performance of FridgeToPlate, we conducted performance testing using Google Lighthouse. Google Lighthouse is a trusted tool for evaluating web application performance and providing valuable insights into areas for improvement. The test was primary done on the Home Page.
+
+##### Performance Report
+
+For detailed performance insights and recommendations, please refer to the following report:
+
+- [Lighthouse Report F2P Home.pdf](https://github.com/COS301-SE-2023/FridgeToPlate/files/12751804/Lighthouse.Report.F2P.Home.pdf)
+
+This performance report highlights key metrics related to web performance, including page load times, accessibility, best practices, and more. It serves as a valuable resource for optimizing FridgeToPlate to ensure a fast and responsive user experience
+
+#### Penetration Testing
+To assess the security of "FridgeToPlate" and identify potential vulnerabilities, we conducted penetration testing. Penetration testing is a crucial step in ensuring the robustness of our application's security measures.
+
+##### Penetration Testing Report
+
+For detailed insights into the results of our penetration testing and the identification of security vulnerabilities, please refer to the following report:
+
+- [Penetration Testing Report.pdf](https://github.com/COS301-SE-2023/FridgeToPlate/files/12751769/Penetration.Testing.Report.pdf)
+
+#### Reliability Testing
+
+To ensure a seamless and reliable experience for our users, we have conducted extensive reliability testing for the "FridgeToPlate" application. This testing assesses the system's ability to perform consistently and without failures over time.
+
+##### Test Summaries
+
+For detailed results and summaries of our reliability tests, please refer to the following file:
+
+- [ReliabilityTestsCSVSummaries.zip](https://github.com/COS301-SE-2023/FridgeToPlate/files/12751783/ReliabilityTestsCSVSummaries.zip)
+
+These test summaries provide insights into the performance and stability of "FridgeToPlate" under various conditions. We use this information to identify and address any potential reliability issues and continuously improve the application's robustness.
+
 
 ### 4.5 Deployment
 
-After all tests have passed, the application is then prepared for deployment. We maintain two distinct deployment environments:
+After all tests have passed, the application is then prepared for deploymentm using GitHub Actions. We maintain two distinct deployment environments:
 
-- **Production**: The Production environment serves as the live operational platform for our software products. This is where the final, thoroughly tested version of our software is deployed for use by our clients and end-users. The Production environment is meticulously maintained to ensure high availability, stability, and security to minimize any disruptions for end-users.
+- **Production**: The Production environment serves as the live operational platform for our software product. This is where the final, thoroughly tested version of our software is deployed for use by our clients and end-users. The Production environment is meticulously maintained to ensure high availability, stability, and security to minimize any disruptions for end-users.
 
 - **Development**: The Development environment is a dedicated space where software development and testing activities are conducted. It serves as the primary workspace for our Development and Testing teams. Here, new features and enhancements are designed, coded, and tested before being promoted to the Production environment. The Development environment allows for controlled testing and validation without affecting the live system.
 
@@ -97,8 +129,7 @@ Please refer to our [deployment environments](https://github.com/COS301-SE-2023/
 
 ### Defect Management
 
-Defects identified during testing will
-e documented, prioritized, and tracked throughout the FridgeToPlate development process. Procedures for defect resolution and retesting will be established.
+Defects identified during testing will be documented, prioritized, and tracked throughout the FridgeToPlate development process. Procedures for defect resolution and retesting will be established.
 
 
 ### Documentation
