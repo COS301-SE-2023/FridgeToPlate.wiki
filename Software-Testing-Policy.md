@@ -85,13 +85,14 @@ Our unit testing efforts are essential for verifying the correctness and functio
 End-To-End Testing with Cypress helps us validate the complete functionality and user experience of our software, ensuring that it performs as expected in real-world scenarios.
 
 #### Perfomance Testing
-To assess and optimize the performance of FridgeToPlate, we conducted performance testing using Google Lighthouse. Google Lighthouse is a trusted tool for evaluating web application performance and providing valuable insights into areas for improvement. The test was primary done on the Home Page.
+To assess and optimize the performance of FridgeToPlate, we conducted performance testing using Google Lighthouse. Google Lighthouse is a trusted tool for evaluating web application performance and providing valuable insights into areas for improvement.
 
 ##### Performance Report
 
 For detailed performance insights and recommendations, please refer to the following report:
 
-- [Lighthouse Report F2P Home.pdf](https://github.com/COS301-SE-2023/FridgeToPlate/files/12751804/Lighthouse.Report.F2P.Home.pdf)
+[LighthouseReports.zip](https://github.com/COS301-SE-2023/FridgeToPlate/files/12764664/LighthouseReports.zip)
+
 
 This performance report highlights key metrics related to web performance, including page load times, accessibility, best practices, and more. It serves as a valuable resource for optimizing FridgeToPlate to ensure a fast and responsive user experience
 
